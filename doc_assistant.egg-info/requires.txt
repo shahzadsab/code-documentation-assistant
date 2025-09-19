@@ -1,0 +1,8 @@
+click
+pyyaml
+sentence-transformers
+openai
+anthropic
+sqlalchemy
+pandas
+numpy<2

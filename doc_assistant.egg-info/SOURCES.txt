@@ -1,0 +1,14 @@
+pyproject.toml
+doc_assistant.egg-info/PKG-INFO
+doc_assistant.egg-info/SOURCES.txt
+doc_assistant.egg-info/dependency_links.txt
+doc_assistant.egg-info/entry_points.txt
+doc_assistant.egg-info/requires.txt
+doc_assistant.egg-info/top_level.txt
+documentation_assistant/__init__.py
+documentation_assistant/cli.py
+documentation_assistant/code_parser.py
+documentation_assistant/consistency_checker.py
+documentation_assistant/core.py
+documentation_assistant/doc_generator.py
+documentation_assistant/vector_store.py
